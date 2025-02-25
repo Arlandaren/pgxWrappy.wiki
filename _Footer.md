@@ -1,1 +1,1 @@
-All the necessary documentation can be found here
+All the necessary documentation can be found [here](https://github.com/Arlandaren/pgxWrappy/wiki/Documentation)
