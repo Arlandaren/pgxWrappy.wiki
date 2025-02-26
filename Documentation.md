@@ -606,11 +606,11 @@ type Address struct {
 type User struct {
     ID      int     `db:"id"`
     Name    string  `db:"name"`
-    Address Address `db:"address"`
+    Address Address `db:"-"`
 }
 ```
 
-- The expected columns in the query would be: `id`, `name`, `address_street`, `address_city`.
+- The expected columns in the query would be: `id`, `name`, `street`, `city`.
 
 ---
 
