@@ -611,6 +611,9 @@ type User struct {
 ```
 
 - The expected columns in the query would be: `id`, `name`, `street`, `city`.
+- It is also possible to give a tag "address", then the expected columns in the query would be: `address_street`, `address_city`
+
+Use the way that suits your situataion.
 
 ---
 
